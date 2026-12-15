@@ -1,7 +1,7 @@
 # Project memory
 
-Repository: https://github.com/jabrielabdillle/financial-market-analytics
-Live demo: https://jabrielabdillle.github.io/financial-market-analytics/
+Repository: https://github.com/jabrielabdillle/Portfolio-Risk-and-Performance-Platform
+Live demo: https://jabrielabdillle.github.io/Portfolio-Risk-and-Performance-Platform/
 User authorized free hosting, mock data, milestone commits, PRs and merging to main.
 
 M1 merged in PR #10: validated daily-price analytics, initial-price drawdown, calendar-day CAGR, configurable Sharpe, tail metrics, deterministic JSON/CSV/SQLite export and provenance. Thirteen Python tests pass.
@@ -13,3 +13,5 @@ M3: GitHub Actions Pages deployment run 44028291382 succeeded for main commit 88
 Dataset contains six fictional asset models over 5,218 weekday dates. All prices and performance are synthetic, not observed ETF performance. No predictions, live feeds, PostgreSQL server or Power BI deployment are claimed.
 
 Local Git fails through missing macOS xcrun; commits use the connected GitHub API. Local source is not a Git checkout. Future updates must start from current remote main, run relevant checks and use reviewed PRs. No paid infrastructure or secrets are required.
+
+2026-12-14: Repository renamed to Portfolio-Risk-and-Performance-Platform to match the resume project title “Portfolio Risk & Performance Platform”. Resume unchanged. Updated current links and page title.
