@@ -1,8 +1,8 @@
-# Financial Market Analytics
+# Portfolio Risk & Performance Platform
 
 An interactive research dashboard for comparing growth, volatility, drawdowns, correlations and tail losses. Python prepares a reproducible dataset; JavaScript recomputes metrics for selected windows; SQLite runs inside the browser through WebAssembly.
 
-**Public demo:** https://jabrielabdillle.github.io/financial-market-analytics/
+**Public demo:** https://jabrielabdillle.github.io/Portfolio-Risk-and-Performance-Platform/
 
 The public dataset is **synthetic**: 31,308 prices across six fictional asset models and 5,218 weekday dates from 2006-01-02 through 2025-12-31. It does not represent actual ETF performance. The demo is an educational analytics tool, not an investment recommendation or predictive model.
 
